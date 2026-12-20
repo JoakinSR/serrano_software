@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoftwarebyIA — Arquitectura y desarrollo de Software, aplicaciones web, agentes IA, servidores MCP y sistemas RAG en producción. Desarrollo frontend senior e ingeniería de IA</title>
+  <meta
+    name="description"
+    content="Desarrollo frontend senior e ingeniería de IA para agencias y empresas: aplicaciones web, agentes IA, servidores MCP y sistemas RAG en producción."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/src/styles.css" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <div class="page">
+    <!-- Navegación superior -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="#inicio" class="brand">
+          <span class="brand__icon">
+            <span class="material-symbols-outlined icon icon--sm" aria-hidden="true">deployed_code</span>
+          </span>
+          <span class="brand__name">Serrano Software by IA</span>
+        </a>
+
+        <nav aria-label="Navegación principal" class="nav">
+          <a href="#servicios" class="nav__link">Servicios</a>
+          <a href="#para-quien" class="nav__link">Para quién</a>
+          <a href="#experiencia" class="nav__link">Experiencia</a>
+          <a href="#contacto" class="nav__link">Contacto</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <a href="#contacto" data-contact-mode="quote" class="header-link">Presupuesto</a>
+          <a href="#contacto" data-contact-mode="call" class="btn btn--primary btn--sm">Agendar llamada</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="inicio" class="main">
+      <!-- Hero fotográfico a sangre -->
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          src="/src/assets/serrano_software_developer.webp"
+          alt="Joaquín Serrano - En estudio moderno de ingeniería de software con iluminación natural y monitores de arquitectura"
+          class="hero__image"
+        />
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <span class="chip">
+              <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">verified</span>
+              <span>10+ años Frontend Senior · Ingeniería de IA</span>
+            </span>
+
+            <h1 id="hero-title" class="hero__title">Software profesional e ingeniería de IA lista para producción</h1>
+
+            <p class="hero__lead">
+              Ayudo a agencias digitales y empresas a lanzar aplicaciones web sólidas, acelerar sus entregas con desarrollo asistido por IA e integrar agentes, servidores MCP y sistemas RAG fiables.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#contacto" data-contact-mode="call" class="btn btn--accent">
+                <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">calendar_month</span>
+                <span>Agendar llamada</span>
+              </a>
+              <a href="#contacto" data-contact-mode="quote" class="btn btn--on-dark">Pedir presupuesto</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Franja de indicadores clave -->
+      <section class="stats" aria-label="Indicadores clave">
+        <div class="container stats__grid">
+          <div class="stat">
+            <span class="stat__icon">
+              <span class="material-symbols-outlined icon icon--sm" aria-hidden="true">workspace_premium</span>
+            </span>
+            <div class="stat__text">
+              <span class="stat__title">10+ años</span>
+              <span class="stat__subtitle">Ingenieria de Software y Arquitectura Frontend</span>
+            </div>
+          </div>
+
+          <div class="stat">
+            <span class="stat__icon">
+              <span class="material-symbols-outlined icon icon--sm" aria-hidden="true">hub</span>
+            </span>
+            <div class="stat__text">
+              <span class="stat__title">MCP, RAG &amp; Agentes</span>
+              <span class="stat__subtitle">Integración real en producción</span>
+            </div>
+          </div>
+
+          <div class="stat">
+            <span class="stat__icon">
+              <span class="material-symbols-outlined icon icon--sm" aria-hidden="true">bolt</span>
+            </span>
+            <div class="stat__text">
+              <span class="stat__title">&lt; 24 horas</span>
+              <span class="stat__subtitle">Respuesta y diagnóstico inicial</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Servicios -->
+      <section id="servicios" class="section">
+        <div class="container section__stack">
+          <div class="section-head">
+            <div class="section-head__text">
+              <h2 class="section-title">Servicios de ingeniería y automatización con IA</h2>
+              <p class="section-subtitle">
+                Capacidades modulares con foco visual y técnico para elevar la calidad de tu producto o acelerar a tu equipo.
+              </p>
+            </div>
+            <a href="#contacto" data-contact-mode="quote" class="link-arrow">
+              <span>Consultar alcance</span>
+              <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="services-row">
+            <article class="card card--feature">
+              <div class="card__body">
+                <div class="card__top">
+                  <span class="icon-box icon-box--on-primary">
+                    <span class="material-symbols-outlined icon icon--md" aria-hidden="true">web</span>
+                  </span>
+                  <span class="pill pill--on-primary">Core · 10 años exp.</span>
+                </div>
+                <header class="card__header">
+                  <h3 class="card__title">Desarrollo de Software y Frontend Profesional</h3>
+                  <p class="card__tech card__tech--on-primary">Vue · Nuxt · TypeScript · Design Systems and IA</p>
+                </header>
+                <p class="card__text">
+                  Aplicaciones web rápidas, accesibles y mantenibles. Desde sistemas de diseño completos hasta interfaces complejas con rendimiento optimizado.
+                </p>
+              </div>
+              <div class="tag-list tag-list--on-primary">
+                <span class="tag tag--secondary">Core Web Vitals</span>
+                <span class="tag tag--secondary">Arquitectura escalable</span>
+                <span class="tag tag--secondary">Testing E2E</span>
+              </div>
+            </article>
+
+            <article class="card card--soft">
+              <div class="card__body">
+                <div class="card__top">
+                  <span class="icon-box">
+                    <span class="material-symbols-outlined icon icon--md" aria-hidden="true">bolt</span>
+                  </span>
+                  <span class="pill">AI-Assisted Dev</span>
+                </div>
+                <header class="card__header">
+                  <h3 class="card__title">Desarrollo Asistido por IA</h3>
+                  <p class="card__tech">Windsurf · Claude Code · OpenCode · n8n</p>
+                </header>
+                <p class="card__text card__text--md card__text--muted">
+                  Acelero entregas integrando flujos asistidos por IA con reglas de repositorio y revisión senior para multiplicar velocidad sin sacrificar calidad.
+                </p>
+              </div>
+              <div class="tag-list">
+                <span class="tag">Sprints más cortos</span>
+                <span class="tag">Formación a equipos</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="services-grid">
+            <article class="card card--plain">
+              <span class="icon-box icon-box--sm icon-box--tint">
+                <span class="material-symbols-outlined icon icon--sm" aria-hidden="true">smart_toy</span>
+              </span>
+              <header class="card__header">
+                <h3 class="card__title card__title--sm">Creación de Agentes IA</h3>
+                <p class="card__tech">Tool Calling · Orquestación</p>
+              </header>
+              <p class="card__text card__text--md card__text--muted">
+                Agentes especializados que operan sobre tus herramientas internas con límites claros, trazabilidad y supervisión humana.
+              </p>
+            </article>
+
+            <article class="card card--plain">
+              <span class="icon-box icon-box--sm icon-box--tint">
+                <span class="material-symbols-outlined icon icon--sm" aria-hidden="true">hub</span>
+              </span>
+              <header class="card__header">
+                <h3 class="card__title card__title--sm">Servidores MCP</h3>
+                <p class="card__tech">Model Context Protocol</p>
+              </header>
+              <p class="card__text card__text--md card__text--muted">
+                Conectores estándar y seguros para exponer tus APIs, bases de datos o CRM directamente a asistentes corporativos.
+              </p>
+            </article>
+
+            <article class="card card--plain">
+              <span class="icon-box icon-box--sm icon-box--tint">
+                <span class="material-symbols-outlined icon icon--sm" aria-hidden="true">database_search</span>
+              </span>
+              <header class="card__header">
+                <h3 class="card__title card__title--sm">Sistemas RAG</h3>
+                <p class="card__tech">Embeddings · Reranking · Citas</p>
+              </header>
+              <p class="card__text card__text--md card__text--muted">
+                Búsqueda semántica y respuestas precisas sobre documentación privada con fuentes verificables y control de acceso.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Para quién -->
+      <section id="para-quien" class="section section--primary">
+        <div class="container section__stack">
+          <div class="section-head">
+            <div class="section-head__text">
+              <h2 class="section-title section-title--on-primary">Cómo colaboro con tu equipo</h2>
+              <p class="section-lead">
+                Dos formatos de trabajo pensados para encajar con la realidad de agencias digitales y empresas que adoptan IA.
+              </p>
+            </div>
+          </div>
+
+          <div class="audience-grid">
+            <article class="audience-card">
+              <div class="audience-card__body">
+                <header class="audience-card__header">
+                  <h3 class="card__title">Agencias y estudios digitales</h3>
+                  <span class="badge badge--sky">Partner técnico</span>
+                </header>
+                <p class="card__text card__text--md card__text--muted">
+                  Refuerzo senior en frontend o en módulos de IA para tus clientes cuando el proyecto exige velocidad, detalle visual y fiabilidad sin ampliar plantilla fija.
+                </p>
+                <ul class="check-list">
+                  <li>
+                    <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">check_circle</span>
+                    <span>Integración directa en tu Slack, GitHub y sprints</span>
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">check_circle</span>
+                    <span>Estimaciones claras por proyecto o bolsa mensual</span>
+                  </li>
+                </ul>
+              </div>
+              <footer class="audience-card__footer">
+                <a href="#contacto" data-contact-mode="call" class="link-arrow">
+                  <span>Explorar colaboración</span>
+                  <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article class="audience-card audience-card--tint">
+              <div class="audience-card__body">
+                <header class="audience-card__header">
+                  <h3 class="card__title">Empresas que adoptan IA</h3>
+                  <span class="badge badge--secondary">A producción</span>
+                </header>
+                <p class="card__text card__text--md card__text--muted">
+                  Llevo tus casos de uso de IA del prototipo a un producto usable por tu equipo: interfaces claras, servidores MCP conectados a tus datos y sistemas RAG auditables.
+                </p>
+                <ul class="check-list">
+                  <li>
+                    <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">check_circle</span>
+                    <span>Arquitectura segura con control de permisos y costes</span>
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">check_circle</span>
+                    <span>Documentación y traspaso limpio a tu equipo interno</span>
+                  </li>
+                </ul>
+              </div>
+              <footer class="audience-card__footer">
+                <a href="#contacto" data-contact-mode="quote" class="link-arrow">
+                  <span>Pedir presupuesto técnico</span>
+                  <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experiencia y metodología -->
+      <section id="experiencia" class="section section--tint">
+        <div class="container">
+          <div class="experience-grid">
+            <div class="experience__media">
+              <div class="portrait-card">
+                <div class="portrait-frame">
+                  <span class="material-symbols-outlined portrait-frame__fallback" aria-hidden="true">deployed_code</span>
+                  <img
+                    src="/src/assets/serrano_software_developer.webp"
+                    alt="Joaquín Serrano - En estudio moderno de ingeniería de software con iluminación natural y monitores de arquitectura"
+                    class="portrait"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="tech-list">
+                  <span class="tech-chip">Vue / Nuxt</span>
+                  <span class="tech-chip">TypeScript</span>
+                  <span class="tech-chip">MCP</span>
+                  <span class="tech-chip">RAG</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="experience__content">
+              <div class="experience__intro">
+                <h2 class="section-title">10 años construyendo interfaces, ahora potenciados con IA</h2>
+                <p class="section-lead section-lead--muted">
+                  Un agente o un sistema RAG solo aporta valor si vive dentro de un software bien diseñado, rápido y fácil de usar. Mi base de una década en frontend cierra la brecha entre los modelos de IA y el usuario final.
+                </p>
+              </div>
+
+              <div class="method-grid">
+                <div class="method-card">
+                  <span class="material-symbols-outlined icon icon--sm method-card__icon" aria-hidden="true">architecture</span>
+                  <h3 class="method-card__title">Diagnóstico claro</h3>
+                  <p class="method-card__text">Definimos alcance, datos y viabilidad antes de picar código.</p>
+                </div>
+
+                <div class="method-card">
+                  <span class="material-symbols-outlined icon icon--sm method-card__icon" aria-hidden="true">code</span>
+                  <h3 class="method-card__title">Entrega iterativa</h3>
+                  <p class="method-card__text">Demos semanales sobre entorno real, código tipado y pruebas.</p>
+                </div>
+
+                <div class="method-card">
+                  <span class="material-symbols-outlined icon icon--sm method-card__icon" aria-hidden="true">handshake</span>
+                  <h3 class="method-card__title">Autonomía total</h3>
+                  <p class="method-card__text">Documentación clara y traspaso completo sin ataduras.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contacto -->
+      <section id="contacto" class="section">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-info">
+              <div class="contact-info__body">
+                <span class="chip chip--compact">Hablemos de tu proyecto</span>
+                <h2 class="section-title section-title--on-primary">Agenda una llamada o solicita presupuesto</h2>
+                <p class="contact-info__text">
+                  Cuéntame qué necesitas construir o qué procesos quieres conectar con IA. En 30 minutos evaluamos enfoque, plazos y presupuesto.
+                </p>
+              </div>
+
+              <div class="contact-info__meta">
+                <div class="contact-meta__row">
+                  <span class="material-symbols-outlined icon icon--xs contact-meta__icon" aria-hidden="true">schedule</span>
+                  <span class="contact-meta__text">Sesión técnica de 30 min sin compromiso</span>
+                </div>
+                <div class="contact-meta__row">
+                  <span class="material-symbols-outlined icon icon--xs contact-meta__icon" aria-hidden="true">mail</span>
+                  <span class="contact-meta__email">hola@softwarebyia.dev</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-panel">
+              <div role="tablist" aria-label="Tipo de contacto" class="tabs">
+                <button id="tab-call" type="button" role="tab" aria-selected="true" aria-controls="panel-call" data-contact-mode="call" class="tab tab--active">Agendar llamada</button>
+                <button id="tab-quote" type="button" role="tab" aria-selected="false" aria-controls="panel-quote" data-contact-mode="quote" class="tab">Pedir presupuesto</button>
+              </div>
+
+              <form id="panel-call" class="form" data-form="booking">
+                <div class="form-group">
+                  <span class="field-label">Selecciona un horario disponible</span>
+                  <div class="slots">
+                    <button type="button" data-slot class="slot slot--active" aria-pressed="true">Jue 17 · 10:00</button>
+                    <button type="button" data-slot class="slot" aria-pressed="false">Jue 17 · 16:30</button>
+                    <button type="button" data-slot class="slot" aria-pressed="false">Vie 18 · 11:00</button>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <label class="field">
+                    <span class="field-label">Nombre o agencia</span>
+                    <input type="text" required placeholder="Ej. Carlos Ruiz / Estudio Delta" class="input" />
+                  </label>
+
+                  <label class="field">
+                    <span class="field-label">Correo profesional</span>
+                    <span class="input-wrap">
+                      <span class="material-symbols-outlined icon icon--xs input-wrap__icon" aria-hidden="true">mail</span>
+                      <input type="email" required placeholder="tu@empresa.com" inputmode="email" class="input input--icon" />
+                    </span>
+                  </label>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--responsive">
+                  <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">calendar_month</span>
+                  <span>Confirmar llamada</span>
+                </button>
+              </form>
+
+              <form id="panel-quote" class="form" data-form="quote" hidden>
+                <div class="form-group">
+                  <span class="field-label">¿Qué servicio necesitas?</span>
+                  <div class="filter-chips">
+                    <button type="button" data-service class="filter-chip filter-chip--active" aria-pressed="true">Frontend Senior</button>
+                    <button type="button" data-service class="filter-chip" aria-pressed="false">Desarrollo con IA</button>
+                    <button type="button" data-service class="filter-chip" aria-pressed="false">Agentes IA</button>
+                    <button type="button" data-service class="filter-chip" aria-pressed="false">Servidor MCP</button>
+                    <button type="button" data-service class="filter-chip" aria-pressed="false">Sistema RAG</button>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <label class="field">
+                    <span class="field-label">Nombre o empresa</span>
+                    <input type="text" required placeholder="Ej. Laura Gómez / TechCorp" class="input" />
+                  </label>
+
+                  <label class="field">
+                    <span class="field-label">Correo profesional</span>
+                    <span class="input-wrap">
+                      <span class="material-symbols-outlined icon icon--xs input-wrap__icon" aria-hidden="true">mail</span>
+                      <input type="email" required placeholder="tu@empresa.com" inputmode="email" class="input input--icon" />
+                    </span>
+                  </label>
+                </div>
+
+                <label class="field">
+                  <span class="field-label">Resumen del proyecto</span>
+                  <textarea rows="3" required placeholder="Describe objetivos, plazos aproximados o stack actual..." class="input textarea"></textarea>
+                </label>
+
+                <button type="submit" class="btn btn--primary btn--responsive">
+                  <span>Solicitar presupuesto</span>
+                </button>
+              </form>
+
+              <div id="contact-confirmation" class="confirmation" hidden>
+                <span class="material-symbols-outlined icon icon--md confirmation__icon" aria-hidden="true">check_circle</span>
+                <div class="confirmation__body">
+                  <h3 id="confirmation-title" class="confirmation__title">Solicitud registrada</h3>
+                  <p id="confirmation-body" class="confirmation__text">Te responderé en menos de 24 horas laborables con los detalles.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <span class="brand__icon brand__icon--sm">
+            <span class="material-symbols-outlined icon icon--xs" aria-hidden="true">deployed_code</span>
+          </span>
+          <span class="site-footer__name">SoftwarebyIA</span>
+        </div>
+        <p class="site-footer__tagline">Desarrollo Frontend Senior · Agentes IA · MCP · Sistemas RAG</p>
+        <span class="site-footer__copy">© 2026 SoftwarebyIA</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
