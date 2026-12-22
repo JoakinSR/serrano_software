@@ -196,41 +196,17 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
 }
 
 /* ==========================================================================
-   Iconos (Material Symbols)
+   Iconos (SVG inline)
    ========================================================================== */
-
-.material-symbols-outlined {
-  display: inline-block;
-  font-family: "Material Symbols Outlined";
-  font-weight: normal;
-  font-style: normal;
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
-  white-space: nowrap;
-  word-wrap: normal;
-  direction: ltr;
-  font-feature-settings: "liga";
-  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-  overflow: hidden;
-  user-select: none;
-  flex-shrink: 0;
-  vertical-align: middle;
-}
 
 .icon {
   display: inline-block;
   width: 1em;
   height: 1em;
   line-height: 1;
-  box-sizing: content-box;
-  overflow: hidden;
-  white-space: nowrap;
   vertical-align: middle;
   flex-shrink: 0;
+  fill: currentColor;
 }
 
 .icon--xs {
@@ -360,6 +336,7 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
 .header-link {
   display: none;
   align-items: center;
+  gap: var(--gutter-xs);
   padding: var(--gutter-sm);
   font-family: var(--font-label);
   font-size: 14px;
@@ -371,6 +348,11 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
 
 .header-link:hover {
   text-decoration: underline;
+}
+
+.header-link--phone {
+  display: inline-flex;
+  white-space: nowrap;
 }
 
 @media (min-width: 640px) {
@@ -1251,7 +1233,7 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
 }
 
 .contact-meta__icon {
-  color: var(--primary-container);
+  color: var(--on-primary);
 }
 
 .contact-meta__text {
@@ -1262,9 +1244,22 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
 
 .contact-meta__email {
   font-family: var(--font-mono);
-  font-size: 13px;
-  line-height: 18px;
+  font-size: 15px;
+  line-height: 22px;
   font-weight: 500;
+}
+
+.contact-meta__link {
+  color: inherit;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.contact-meta__link:hover {
+  text-decoration: underline;
 }
 
 .contact-panel {
@@ -1291,55 +1286,12 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
   }
 }
 
-/* Pestañas ---------------------------------------------------------------- */
-
-.tabs {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--gutter-sm);
-  padding: var(--gutter-xs);
-  border: 1px solid var(--outline-variant);
-  border-radius: var(--radius-full);
-  background-color: var(--surface-low);
-}
-
-.tab {
-  padding: 10px var(--gutter-md);
-  border-radius: var(--radius-full);
-  background-color: transparent;
-  color: var(--on-surface-variant);
-  font-family: var(--font-label);
-  font-size: 14px;
-  line-height: 20px;
-  letter-spacing: 0.1px;
-  font-weight: 600;
-  transition:
-    color var(--duration-state) var(--ease-state),
-    background-color var(--duration-state) var(--ease-state);
-}
-
-.tab:hover {
-  color: var(--primary);
-}
-
-.tab--active,
-.tab--active:hover {
-  background-color: var(--primary);
-  color: var(--on-primary);
-}
-
 /* Formularios ------------------------------------------------------------- */
 
 .form {
   display: flex;
   flex-direction: column;
   gap: var(--gutter-md);
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: var(--gutter-xs);
 }
 
 .field {
@@ -1361,40 +1313,6 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--gutter-md);
-}
-
-.slots {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--gutter-sm);
-}
-
-.slot {
-  padding: 10px var(--gutter-md);
-  border: 1px solid var(--outline-variant);
-  border-radius: var(--radius-md);
-  background-color: var(--surface-lowest);
-  color: var(--on-surface-variant);
-  font-family: var(--font-mono);
-  font-size: 13px;
-  line-height: 18px;
-  font-weight: 500;
-  text-align: center;
-  transition:
-    border-color var(--duration-state) var(--ease-state),
-    background-color var(--duration-state) var(--ease-state),
-    color var(--duration-state) var(--ease-state);
-}
-
-.slot:hover {
-  border-color: var(--primary);
-}
-
-.slot--active,
-.slot--active:hover {
-  border-color: var(--primary);
-  background-color: var(--sky-tint);
-  color: var(--light-on-primary-container);
 }
 
 .input {
@@ -1444,88 +1362,7 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
   pointer-events: none;
 }
 
-.filter-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--gutter-sm);
-}
 
-.filter-chip {
-  display: inline-flex;
-  align-items: center;
-  padding: var(--gutter-sm) var(--gutter-md);
-  border: 1px solid var(--outline-variant);
-  border-radius: var(--radius-full);
-  background-color: var(--surface-lowest);
-  color: var(--on-surface-variant);
-  font-family: var(--font-label);
-  font-size: 13px;
-  line-height: 18px;
-  letter-spacing: 0.1px;
-  font-weight: 500;
-  transition:
-    border-color var(--duration-state) var(--ease-state),
-    background-color var(--duration-state) var(--ease-state),
-    color var(--duration-state) var(--ease-state);
-}
-
-.filter-chip:hover {
-  border-color: var(--primary);
-}
-
-.filter-chip--active,
-.filter-chip--active:hover {
-  border-color: var(--primary);
-  background-color: var(--secondary-container);
-  color: var(--on-secondary-container);
-}
-
-/* Mensaje de confirmación -------------------------------------------------- */
-
-.confirmation {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--gutter-md);
-  padding: var(--gutter-lg);
-  border: 1px solid var(--primary-container);
-  border-radius: var(--radius-lg);
-  background-color: var(--sky-tint);
-}
-
-.confirmation__icon {
-  color: var(--on-primary-container);
-}
-
-.confirmation__body {
-  display: flex;
-  flex-direction: column;
-  gap: var(--gutter-xs);
-}
-
-.confirmation__title {
-  font-family: var(--font-headline);
-  font-size: 20px;
-  line-height: 28px;
-  font-weight: 600;
-  color: var(--on-primary-container);
-}
-
-.confirmation__text {
-  font-family: var(--font-body);
-  font-size: 16px;
-  line-height: 24px;
-  color: var(--on-primary-container);
-}
-
-@media (min-width: 640px) {
-  .form-row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .slots {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
 
 /* ==========================================================================
    Footer
@@ -1569,6 +1406,21 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
   text-wrap: balance;
 }
 
+.site-footer__phone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gutter-xs);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--inverse-on-surface);
+}
+
+.site-footer__phone:hover {
+  text-decoration: underline;
+}
+
 .site-footer__copy {
   font-family: var(--font-label);
   font-size: 12px;
@@ -1582,3 +1434,24 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
     flex-direction: row;
   }
 }
+
+/* Estado del formulario de contacto ---------------------------------------- */
+.form-status {
+  min-height: 1.5rem;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--on-surface-variant);
+}
+
+.form-status--success {
+  color: #0b6b4f;
+}
+
+.form-status--error {
+  color: #b3261e;
+}
+
+
+

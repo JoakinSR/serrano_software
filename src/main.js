@@ -1,69 +1,52 @@
-const tabCall = document.getElementById('tab-call');
-const tabQuote = document.getElementById('tab-quote');
-const panelCall = document.getElementById('panel-call');
-const panelQuote = document.getElementById('panel-quote');
-const confirmation = document.getElementById('contact-confirmation');
-const confirmationTitle = document.getElementById('confirmation-title');
-const confirmationBody = document.getElementById('confirmation-body');
+const form = document.getElementById('contact-form');
+const status = document.getElementById('contact-form-status');
 
-function switchContactTab(mode) {
-  const isCall = mode === 'call';
-
-  tabCall.setAttribute('aria-selected', String(isCall));
-  tabQuote.setAttribute('aria-selected', String(!isCall));
-  tabCall.classList.toggle('tab--active', isCall);
-  tabQuote.classList.toggle('tab--active', !isCall);
-
-  panelCall.hidden = !isCall;
-  panelQuote.hidden = isCall;
-  confirmation.hidden = true;
-}
-
-function selectSlot(selected) {
-  document.querySelectorAll('.slot').forEach((slot) => {
-    const isActive = slot === selected;
-    slot.classList.toggle('slot--active', isActive);
-    slot.setAttribute('aria-pressed', String(isActive));
-  });
-}
-
-function toggleServiceChip(chip) {
-  const isActive = chip.getAttribute('aria-pressed') !== 'true';
-  chip.classList.toggle('filter-chip--active', isActive);
-  chip.setAttribute('aria-pressed', String(isActive));
-}
-
-document.addEventListener('click', (event) => {
-  const modeTrigger = event.target.closest('[data-contact-mode]');
-  if (modeTrigger) switchContactTab(modeTrigger.dataset.contactMode);
-
-  const slot = event.target.closest('[data-slot]');
-  if (slot) selectSlot(slot);
-
-  const chip = event.target.closest('[data-service]');
-  if (chip) toggleServiceChip(chip);
-});
-
-const formMessages = {
-  booking: {
-    title: 'Llamada reservada',
-    body: 'Recibirás la invitación de calendario en tu correo en los próximos minutos.',
-  },
-  quote: {
-    title: 'Solicitud de presupuesto recibida',
-    body: 'Revisaré los detalles de tu proyecto y te responderé en menos de 24 horas laborables.',
-  },
-};
-
-document.querySelectorAll('form[data-form]').forEach((form) => {
-  form.addEventListener('submit', (event) => {
+if (form && status) {
+  form.addEventListener('submit', async (event) => {
     event.preventDefault();
 
-    const message = formMessages[form.dataset.form];
-    if (!message) return;
+    const submitButton = form.querySelector('button[type="submit"]');
+    const originalText = submitButton ? submitButton.textContent.trim() : '';
 
-    confirmationTitle.textContent = message.title;
-    confirmationBody.textContent = message.body;
-    confirmation.hidden = false;
+    status.className = 'form-status';
+    status.textContent = 'Enviando solicitud...';
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = 'Enviando...';
+    }
+
+    try {
+      const response = await fetch(form.action, {
+        method: form.method,
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+      });
+
+      if (response.ok) {
+        form.reset();
+        status.className = 'form-status form-status--success';
+        status.textContent = 'Solicitud enviada correctamente. Te responderé en menos de 24 horas laborables.';
+      } else {
+        let message = 'No se pudo enviar el formulario. Inténtalo de nuevo o escribe a hola@softwarebyia.dev.';
+        try {
+          const data = await response.json();
+          if (data && Array.isArray(data.errors) && data.errors.length > 0) {
+            message = data.errors.map((error) => error.message).join(' ');
+          }
+        } catch (_) {
+          // Ignore JSON parse errors and use fallback message.
+        }
+        status.className = 'form-status form-status--error';
+        status.textContent = message;
+      }
+    } catch (_) {
+      status.className = 'form-status form-status--error';
+      status.textContent = 'Error de conexión. Revisa tu red e inténtalo de nuevo.';
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = originalText || 'Enviar solicitud';
+      }
+    }
   });
-});
+}
