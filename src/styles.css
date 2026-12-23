@@ -641,6 +641,71 @@ body:has(#contacto:target) .nav__link[href="#contacto"] {
 }
 
 /* ==========================================================================
+   Franja de trayectoria / empresas
+   ========================================================================== */
+
+.trust-strip {
+  background-color: var(--surface-lowest);
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.trust-strip__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-sm);
+  padding-block: var(--gutter-md);
+}
+
+.trust-strip__label {
+  font-family: var(--font-label);
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.trust-strip__text {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--on-surface-variant);
+}
+
+.trust-strip__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gutter-sm) var(--gutter-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trust-strip__item {
+  font-family: var(--font-headline);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--on-secondary-container);
+}
+
+@media (min-width: 640px) {
+  .trust-strip__inner {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--gutter-sm) var(--gutter-lg);
+  }
+
+  .trust-strip__label {
+    padding-right: var(--gutter-md);
+    border-right: 1px solid var(--outline-variant);
+  }
+}
+
+/* ==========================================================================
    Secciones y encabezados
    ========================================================================== */
 
